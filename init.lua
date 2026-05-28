@@ -1,5 +1,6 @@
 require("config.lazy")
 require("config.mapping")
+require("config.lsp")
 
 local opts = vim.opt
 vim.o.background = "dark"

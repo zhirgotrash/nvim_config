@@ -1,4 +1,20 @@
 return {
+  {
+    "williamboman/mason-lspconfig.nvim",
+    opts = {
+      ensure_installed = {
+        "ts_ls",
+        "html",
+        "cssls",
+        "tailwindcss",
+        "lua_ls",
+        "emmet_ls",
+        "pyright",
+        "eslint",
+      }
+    },
+    dependencies = {
+      {
     "mason-org/mason.nvim",
     opts = {
         ui = {
@@ -9,4 +25,9 @@ return {
             }
         }
     }
+},
+"neovim/nvim-lspconfig"
+
+    }
+  }
 }

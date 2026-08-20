@@ -3,6 +3,12 @@ return {
     "williamboman/mason-lspconfig.nvim",
     opts = {
       ensure_installed = {
+          -- LSP
+        "intelephense", 
+        -- Formatter
+        "php-cs-fixer", 
+        -- Linter
+        "phpstan",
         "ts_ls",
         "html",
         "cssls",

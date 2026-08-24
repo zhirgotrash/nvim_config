@@ -1,6 +1,8 @@
 require("config.lazy")
 require("config.mapping")
 require("config.lsp")
+require("config.dap")
+require("config.rcarriga")
 
 local opts = vim.opt
 vim.o.background = "dark"

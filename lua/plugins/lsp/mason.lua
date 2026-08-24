@@ -5,10 +5,6 @@ return {
       ensure_installed = {
           -- LSP
         "intelephense", 
-        -- Formatter
-        "php-cs-fixer", 
-        -- Linter
-        "phpstan",
         "ts_ls",
         "html",
         "cssls",
@@ -17,6 +13,8 @@ return {
         "emmet_ls",
         "pyright",
         "eslint",
+        "clangd",
+        "asm"
       }
     },
     dependencies = {

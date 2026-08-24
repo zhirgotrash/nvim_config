@@ -10,3 +10,9 @@ vim.keymap.set('n', '<C-n>', '<cmd>Neotree toggle<cr>', { desc = 'Toggle Neo-tre
 
 vim.keymap.set('n', '<space>e', vim.diagnostic.open_float, { desc = 'Show line diagnostics' })
 
+vim.keymap.set('n', '<F5>', function() require('dap').continue() end, { desc = 'Запуск/Продолжение' })
+vim.keymap.set('n', '<F10>', function() require('dap').step_over() end, { desc = 'Шаг обхода (Step Over)' })
+vim.keymap.set('n', '<F11>', function() require('dap').step_into() end, { desc = 'Шаг внутрь (Step Into)' })
+vim.keymap.set('n', '<F12>', function() require('dap').step_out() end, { desc = 'Шаг наружу (Step Out)' })
+vim.keymap.set('n', '<Leader>b', function() require('dap').toggle_breakpoint() end, { desc = 'Точка останова' })
+

@@ -15,6 +15,10 @@ return {
         "eslint",
         "clangd",
         "asm"
+      },
+      registries = {
+        "github:mason-org/mason-registry",
+        "github:Crashdummyy/mason-registry",
       }
     },
     dependencies = {
